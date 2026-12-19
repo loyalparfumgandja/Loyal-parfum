@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171717">
+<title>LOYAL PARFUM | Gəncə</title>
+<style>
+:root{
+  --bg:#171717;
+  --gold:#d6b779;
+  --muted:#bdb8ae;
+  --panel:#242321;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at top,#34302a 0,#171717 48%);
+  color:#f7f4ed;
+  font-family:Arial,Helvetica,sans-serif;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:28px 16px;
+}
+main{
+  width:100%;
+  max-width:440px;
+  text-align:center;
+}
+.brand-logo{
+  display:block;
+  max-width:210px;
+  width:100%;
+  height:auto;
+  margin:6px auto 14px;
+  border-radius:12px;
+  object-fit:contain;
+}
+.logo{
+  font-family:Georgia,serif;
+  font-size:52px;
+  letter-spacing:8px;
+  color:var(--gold);
+  margin:8px 0 0 8px;
+}
+.sub{
+  letter-spacing:6px;
+  color:var(--gold);
+  font-size:11px;
+  margin:5px 0 20px 6px;
+}
+.tag{
+  color:#eee8dc;
+  font-family:Georgia,serif;
+  font-style:italic;
+  font-size:17px;
+  margin:0 0 26px;
+}
+h1{
+  font-size:11.5px;
+  letter-spacing:2px;
+  line-height:1.55;
+  font-weight:500;
+  color:var(--muted);
+  margin:0 0 18px;
+  padding:0 6px;
+}
+.links{
+  display:grid;
+  gap:12px;
+}
+a{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  text-decoration:none;
+  color:#f8f5ef;
+  background:linear-gradient(135deg,#292825,#201f1d);
+  border:1px solid rgba(214,183,121,.48);
+  border-radius:13px;
+  padding:17px 18px;
+  font-size:15px;
+  transition:.2s;
+}
+a:hover{
+  border-color:var(--gold);
+  transform:translateY(-1px);
+  background:#302d27;
+}
+.symbol{
+  color:var(--gold);
+  font-size:18px;
+  width:22px;
+}
+.address{
+  margin-top:25px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+.address strong{
+  display:block;
+  color:#eee8dc;
+  font-size:14px;
+  font-weight:500;
+}
+footer{
+  margin-top:28px;
+  color:#8e887e;
+  font-size:10px;
+  letter-spacing:2px;
+}
+</style>
+</head>
+<body>
+<main>
+  <img
+    src="./logo.PNG"
+    alt="LOYAL PARFUM"
+    class="brand-logo"
+    onerror="this.style.display='none';document.getElementById('fallback-brand').style.display='block';"
+  >
+  <div id="fallback-brand" style="display:none">
+    <div class="logo">LOYAL</div>
+    <div class="sub">PARFUM</div>
+  </div>
+  <p class="tag">Sənin ətrin, sənin imzan.</p>
+  <h1>SİFARİŞ, MƏSLƏHƏT VƏ YENİ KOLLEKSİYALAR ÜÇÜN RƏSMİ KANALLARIMIZ</h1>
+  <section class="links">
+    <a href="https://www.instagram.com/loyal_gandja/" target="_blank" rel="noopener"><span class="symbol">◎</span> Instagram</a>
+    <a href="https://www.tiktok.com/@loyal_gandja" target="_blank" rel="noopener"><span class="symbol">♪</span> TikTok</a>
+    <a href="https://wa.me/994773462020" target="_blank" rel="noopener"><span class="symbol">◉</span> WhatsApp ilə əlaqə</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Cavadxan+47A%2C+Ganja%2C+Azerbaijan" target="_blank" rel="noopener"><span class="symbol">⌖</span> Ünvanımız — Xəritədə aç</a>
+  </section>
+  <div class="address">Bizi ziyarət edin<strong>Cavadxan küçəsi 47A, Gəncə</strong>Telefon: 077 346 20 20</div>
+  <footer>LOYAL PARFUM · GƏNCƏ</footer>
+</main>
+</body>
+</html>
